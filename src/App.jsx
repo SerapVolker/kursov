@@ -1,41 +1,46 @@
-import { useState } from 'react'
-import MainPage from './Pages/MainPage'
-import Frames from './Pages/Frames'
-import Frames2 from './Pages/Frames2'
-import Frame3 from './Pages/Frame3'
-import Carousel from './Pages/Carousel'
-import Frames4 from './Pages/Frames4'
-import Frames5 from './Pages/Frames5'
-import Frames6 from './Pages/Frames6'
-import Frames7 from './Pages/Frames7'
-import Textstrelka from './Component/Textstrelka'
-import Textstrelka2 from './Component/Textstrelka2'
-import Textstrelka3 from './Component/Textstrelka3'
-import Textstrelka4 from './Component/Textstrelka4'
-import Textstrelka5 from './Component/Textstrelka5'
+import MainPage from './Pages/MainPage';
+import Header from './Component/Header';
+import Restaurant from './Pages/Restaurant';
+import Menu from './Pages/Menu';
+import News from './Pages/News';
+import Contact from './Pages/Contact';
+import GoogleMapComponent from './Component/GoogleMapComponent';
+import Buttons from './Component/Buttons';
+
 function App() {
-  
-
-
   return (
-        <div>
-        <MainPage/>
-        <Frames/>
-        <Frames2/>
-        <Frame3/>
-       <Carousel/>
-        <Frames4/>
-         <Textstrelka/>
-          <Textstrelka2/>
-          <Textstrelka3/>
-          <Textstrelka4/>
-          <Textstrelka5/>
-           <Frames5/>
-             <Frames6/>
-             <Frames7/>
-      </div>
+    <div>
+      <Header />
       
-  )
+      {/* Секция MainPage с ID */}
+      <section id="main">
+        <MainPage />
+      </section>
+      
+      {/* Секция Restaurant с ID */}
+      <section id="restaurant">
+        <Restaurant />
+      </section>
+      
+      {/* Секция Menu с ID */}
+      <section id="menu">
+        <Menu />
+      </section>
+      
+      {/* Секция News с ID */}
+      <section id="news">
+        <News />
+      </section>
+      
+      {/* Секция Contact с ID */}
+      <section id="contacts">
+        <Contact />
+      </section>
+      
+      <GoogleMapComponent />
+      <Buttons />
+    </div>
+  );
 }
 
-export default App
+export default App;

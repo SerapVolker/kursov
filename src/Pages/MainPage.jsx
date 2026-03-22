@@ -1,114 +1,77 @@
 import React from 'react'
 import styled from 'styled-components'
-import logo from'../Photo/logotip.png'
-import Background from '../Photo/Framemain.png'
-import Line from '../Photo/Vector.png'
+import Background from '../Photo/background.svg'
+
 const Wrapper = styled.div`
-`
-const Container = styled.div`
- margin-top:
- margin-left: 100px;
-` 
-const Home = styled.div`
- color: #3c00f2ff;
- font-size: 38px;
- margin-left: 500px;
- margin-top: -150px;
-`
- const Works = styled.div`
- font-size: 38px;
- color: #4d4d4dff;
- margin-left: 700px;
- margin-top: -96px;
- `
-const About = styled.div`
-font-size: 38px;
- color: #4e4e4eff;
- margin-left: 900px;
- margin-top: -99px;
-`
-const Button = styled.div`
- margin-left: 1200px;
- margin-top: -110px;
-button{
-        background-color: #3c00f2ff;
-        width: 180px;
-        height: 70px;
-        font-size: 22px;
-        color: white;
-    }
-button:hover{ 
-background-color: #e3e3e3ff; 
-  transform: translateX(0px); 
-  color: black;
-        }
- `
-const Frame = styled.div`
-padding-left: 130px;
-`
-const Text = styled.div`
-font-size: 19px;
-margin-top: -550px;
-`
-const Text1 = styled.div`
-font-size: 19px;
-color: #ff6a00ff;
-margin-top: -30px;
-`
-const Text2 = styled.div`
-font-size: 19px;
-margin-top: -30px;
-`
-const Text3 = styled.div`
-font-size: 20px;
-font-weight: lighter;
+ background-image: url(${Background}); 
+ background-size: cover;
+  background-position: absolute;
+  width: 1905px; 
+  height: 1000px;   
 
 `
-const Button1 = styled.div`
-margin-top:;
-z-index:1;
-button{
-      
-        background-color: #3c00f2ff;
-        width: 230px;
-        height: 70px;
-        font-size: 20px;
-        color: white;
-    }
-button:hover{ 
-background-color: #e3e3e3ff; 
-  transform: translateX(0px); 
-  color: black;
-        }
- 
+
+const BorderedText = styled.div`
+  border: ${props => props.borderWidth || '2px'} solid ${props => props.borderColor || '#ffffff'};
+  padding: ${props => props.padding || '1px 40px'};
+  width: ${props => props.width || 'auto'};
+  height: ${props => props.height || 'auto'};
+  display: inline-block;
+   font-weight: 100;
+  font-family: 'Cormorant Unicase', serif;
+  color:  rgb(255, 255, 255);
+  font-size: 65px;  
+  margin-top: 160px;
+  margin-left: 92px;
 `
-const Lines = styled.div`
-margin-top: -400px;
-margin-left: -130px;
-position:absolute;
-    z-index: -1;
+const Text = styled.p`
+font-size: 35px;
+margin-left:92px;
+margin-top: 55px;
+  font-family: 'Cormorant Unicase', serif;
+
+`
+const Text2 = styled.p`
+margin-left:700px;
+margin-top: -45px;
+font-size: 30px;
+  font-family: 'Cormorant Unicase', serif;
+`
+const Button = styled.div`
+margin-left: 92px;
+font-size: 40px;
+
+button{
+ background: rgba(255, 255, 255, 0);
+   border: ${props => props.borderWidth || '2px'} solid ${props => props.borderColor || '#ffffff'};
+  padding: ${props => props.padding || '15px 40px'};
+  width: ${props => props.width || 'auto'};
+  height: ${props => props.height || 'auto'};
+  border-radius: 0px;
+    font-weight: Thin;
+  cursor: pointer;
+  transition: background-color 0.8s ease;
+    font-family: 'Cormorant Unicase', serif;
+}
+  button:hover{ 
+background-color: rgb(255, 255, 255); 
+  color: #000000;
+  font-weight: Thin;
+  transition: background-color 0.8s ease;
+    font-family: 'Cormorant Unicase', serif;
+}
 `
 const MainPage = () => {
   return (
     <Wrapper>
-    <Container>
-      <img src={logo} alt='logo' />
-    </Container>
-    <Home><h6>Home</h6></Home>
-<Works><h6>Works</h6></Works>
-<About><h6>About</h6></About>
-<Button><button>Contact us</button></Button>
-<Frame>
-  <img src={Background} alt='frame' />
-  <Text><h1>Make your business</h1></Text>
-  <Text1><h1>more powerful</h1></Text1>
-  <Text2><h1>with us</h1></Text2>
-  <Text3><p>We provide various services to make<br/> your business grow and get bigger. Your<br/> satisfaction is our first priority.</p></Text3>
- <Lines><img src={Line}width={1580}height={800}/></Lines>
- <Button1><button>Get started →</button></Button1>
- 
-</Frame>
 
+<BorderedText>ВЫСШИЙ ВКУС</BorderedText>
+<Text>Шеф-повара — мастера искусства и вкуса, их призвание —<br/>
+создавать произведения искусства на кухне и делать<br/> невозможное, используя такое простое понятие, как вкус.<br/>
+ Искусство вкуса и безупречное обслуживание — это<br/> 
+ высшее наслаждение.</Text>
+ <Text2>(Марко Валентини)</Text2>
+ <Button><button>ЗАБРОНИРОВАТЬ СТОЛИК</button></Button>
 </Wrapper>
 
   )
